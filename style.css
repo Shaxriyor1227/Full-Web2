@@ -1,0 +1,406 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+}
+.search input{
+    width: 300px;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+.search i{
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.btns{
+    display: flex;
+    gap: 20px;
+}
+
+.btn-signin{
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+    border: 1px solid #10B981;
+    border-radius: 20px;
+    background-color: white;
+    color: #10B981;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-started{
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: #10B981;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav{
+    margin-top: 30px;
+    width: 100%;
+    height: 60px;
+    background-color: #10B981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.nav ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.main-left{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 80vh;
+    width: 50%;
+}
+
+.main-left h1{
+    font-size: 64px;
+}
+
+.main-left p{
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.main-left button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    background-color: #10B981;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pods{
+    width: 100%;
+    height: 591px;
+    background-color: #845EC2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pods-right{
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 80px;
+}
+.pods-right h1{
+    color: white;
+    font-size: 44px;
+}
+.pods-right p{
+    color: white;
+    font-size: 21px;
+}
+
+.pods-btns{
+    display: flex;
+    gap: 20px;
+}
+
+.pods-right button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    background-color:#10B981;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.pods-btns a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.seller{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    padding: 0 100px;
+}
+
+.seller h1{
+    font-size: 44px;
+}
+
+.href{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.href a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    padding-left: 15px;
+}
+.href button{
+    padding: 25px 40px;
+    border: none;
+    border-radius: 50%;
+    background-color:#10B981;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.seller-img{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.seller-img i{
+    font-size: 40px;
+    color: #10B981;
+    cursor: pointer;
+}
+
+.seller-btns{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+}
+.seller-btns button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    background-color:#10B981;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.b3{
+    position: relative;
+    right: 66px;
+}
+.b2{
+    position: relative;
+    right: 33px;
+}
+
+.launch{
+    width: 100%;
+    height: 591px;
+    background-color: #845EC2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer {
+    background-color: #ffffff;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cta-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.cta-text {
+    font-size: 18px;
+    color: #333;
+}
+
+.cta-button {
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #16a085;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 60px 40px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.footer-column h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #1abc9c;
+    font-weight: 600;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #1abc9c;
+}
+
+.email-form {
+    display: flex;
+    gap: 0;
+    margin-top: 15px;
+}
+
+.email-input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.email-input:focus {
+    border-color: #1abc9c;
+}
+
+.submit-button {
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button i {
+    font-size: 16px;
+}
+
+.submit-button:hover {
+    background-color: #16a085;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.legal-links {
+    display: flex;
+    gap: 30px;
+}
+
+.legal-links a {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.legal-links a:hover {
+    color: #1abc9c;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links i {
+    color: #333;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #1abc9c;
+}
+
+
+
